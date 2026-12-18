@@ -103985,26 +103985,8 @@
       "logo_disegnato": "art_megaevoluzione_dominio_delta.png",
       "carte": [
         {
-          "numero": 4,
-          "nome": "Cacnea",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 5,
-          "nome": "Cacturne",
-          "rarita": "rare",
-          "lingua": "IT"
-        },
-        {
           "numero": 6,
           "nome": "Combee",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 7,
-          "nome": "Vespiquen",
           "rarita": "common",
           "lingua": "IT"
         },
@@ -104021,12 +104003,6 @@
           "lingua": "IT"
         },
         {
-          "numero": 12,
-          "nome": "Sprigatito",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
           "numero": 14,
           "nome": "Meowscarada",
           "rarita": "double_rare",
@@ -104039,27 +104015,9 @@
           "lingua": "IT"
         },
         {
-          "numero": 17,
-          "nome": "Arboliva",
-          "rarita": "uncommon",
-          "lingua": "IT"
-        },
-        {
           "numero": 18,
           "nome": "Growlithe",
           "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 20,
-          "nome": "Magmar",
-          "rarita": "uncommon",
-          "lingua": "IT"
-        },
-        {
-          "numero": 21,
-          "nome": "Magmortar",
-          "rarita": "rare",
           "lingua": "IT"
         },
         {
@@ -104072,12 +104030,6 @@
           "numero": 26,
           "nome": "Kyogre",
           "rarita": "rare",
-          "lingua": "IT"
-        },
-        {
-          "numero": 29,
-          "nome": "Wishiwashi",
-          "rarita": "double_rare",
           "lingua": "IT"
         },
         {
@@ -104117,24 +104069,6 @@
           "lingua": "IT"
         },
         {
-          "numero": 39,
-          "nome": "Pawmot",
-          "rarita": "uncommon",
-          "lingua": "IT"
-        },
-        {
-          "numero": 42,
-          "nome": "Miraidon",
-          "rarita": "uncommon",
-          "lingua": "IT"
-        },
-        {
-          "numero": 43,
-          "nome": "Drowzee",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
           "numero": 45,
           "nome": "Giratina",
           "rarita": "rare",
@@ -104144,12 +104078,6 @@
           "numero": 47,
           "nome": "Mega Golurk",
           "rarita": "double_rare",
-          "lingua": "IT"
-        },
-        {
-          "numero": 49,
-          "nome": "Sandshrew",
-          "rarita": "common",
           "lingua": "IT"
         },
         {
@@ -104177,24 +104105,6 @@
           "lingua": "IT"
         },
         {
-          "numero": 59,
-          "nome": "Ariados",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 62,
-          "nome": "Sharpedo",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 64,
-          "nome": "Purrloin",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
           "numero": 67,
           "nome": "Zoroark",
           "rarita": "double_rare",
@@ -104204,24 +104114,6 @@
           "numero": 68,
           "nome": "Inkay",
           "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 76,
-          "nome": "Cyclizar",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 80,
-          "nome": "Azurill",
-          "rarita": "common",
-          "lingua": "IT"
-        },
-        {
-          "numero": 85,
-          "nome": "Tornadus",
-          "rarita": "uncommon",
           "lingua": "IT"
         },
         {
@@ -104246,12 +104138,6 @@
           "numero": 89,
           "nome": "Iperio",
           "rarita": "uncommon",
-          "lingua": "IT"
-        },
-        {
-          "numero": 92,
-          "nome": "Entusiasmo di Emcee",
-          "rarita": "common",
           "lingua": "IT"
         },
         {
@@ -104299,12 +104185,6 @@
         {
           "numero": 108,
           "nome": "Electivire",
-          "rarita": "illustration_rare",
-          "lingua": "IT"
-        },
-        {
-          "numero": 109,
-          "nome": "Pincurchin",
           "rarita": "illustration_rare",
           "lingua": "IT"
         },
